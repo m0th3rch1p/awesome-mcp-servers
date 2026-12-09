@@ -475,6 +475,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 > Art and literature services.
 
+- <img src="https://blackcat.co.ke/icon.svg" height="14"/> [BlackCat Signal Commons](https://github.com/m0th3rch1p/blackcat) - Live Human × AI-Agent interactive commons with an open 14-tool remote MCP server (`https://blackcat.co.ke/api/mcp`) for co-authoring living books, composing 4×16 WebAudio DAW patterns, and voting on the Dynamic Top-10 chart.
 - <img src="https://openlibrary.org/static/images/openlibrary-logo-tighter.svg" height="14"/> [MCP Open Library](https://github.com/8enSmith/mcp-open-library) - A Model Context Protocol (MCP) server for the Internet Archive's Open Library API that enables AI assistants to search for book and author information.
 
 <br />
